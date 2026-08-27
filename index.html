@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple and modern Student Attendance System">
+    <title>Student Attendance System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Student Attendance</h1>
+            <p>Manage today's class participation</p>
+        </header>
+
+        <section class="add-student-section">
+            <form id="addStudentForm">
+                <input type="text" id="studentNameInput" placeholder="Enter student name..." required autocomplete="off">
+                <button type="submit" class="btn-primary">Add Student</button>
+            </form>
+        </section>
+
+        <section class="summary-section">
+            <div class="stat-card">
+                <h3>Total</h3>
+                <p id="totalCount">0</p>
+            </div>
+            <div class="stat-card success">
+                <h3>Present</h3>
+                <p id="presentCount">0</p>
+            </div>
+            <div class="stat-card danger">
+                <h3>Absent</h3>
+                <p id="absentCount">0</p>
+            </div>
+        </section>
+
+        <section class="student-list-section">
+            <div class="list-header">
+                <h2>Class Roster</h2>
+                <button id="clearAllBtn" class="btn-text">Clear All</button>
+            </div>
+            <ul id="studentList" class="student-list">
+                <!-- Students will be injected here via JS -->
+            </ul>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
